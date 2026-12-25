@@ -10,6 +10,10 @@ jobs:
   build:
     runs-on: ubuntu-latest
 
+    env:
+      # Test value for CI only
+      SECRET_KEY: ci-test-value-not-used-anywhere-else
+
     services:
       mysql:
         image: mysql:8.0
