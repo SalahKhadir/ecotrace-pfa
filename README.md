@@ -71,6 +71,9 @@ source venv/bin/activate
 # Install dependencies
 pip install -r requirements.txt
 
+# Create your .env file, then set SECRET_KEY in it
+cp .env.example .env
+
 # Run migrations
 python manage.py makemigrations
 python manage.py migrate
@@ -97,7 +100,7 @@ npm run dev
 ## 🔧 Configuration
 
 ### Environment Variables
-Create a `.env` file in the backend directory:
+`SECRET_KEY` is required. Create a `.env` file in the backend directory (see `backend/.env.example`):
 ```env
 SECRET_KEY=your-secret-key-here
 DEBUG=True
